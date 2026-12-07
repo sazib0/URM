@@ -22,6 +22,7 @@ export const navigationConfig = [
       { title: "Inventory", href: "/resources/inventory" },
       { title: "Allocation", href: "/resources/allocation" },
       { title: "Utilization", href: "/resources/utilization" },
+      { title: "Maintenance", href: "/resources/maintenance" },
     ],
   },
   {
@@ -30,6 +31,7 @@ export const navigationConfig = [
     items: [
       { title: "Capacity Planning", href: "/planning/capacity" },
       { title: "Forecasting", href: "/planning/forecasting" },
+      { title: "Schedule Optimization", href: "/planning/schedule" },
     ],
   },
   {
@@ -45,7 +47,9 @@ export const navigationConfig = [
     title: "Financials",
     icon: DollarSign,
     items: [
-      
+      { title: "Budget Management", href: "/financials/budget" },
+      { title: "Cost Tracking", href: "/financials/costs" },
+      { title: "Expense Analysis", href: "/financials/expenses" },
     ],
   },
   { title: "Integrations", href: "/integrations", icon: Link2 },
